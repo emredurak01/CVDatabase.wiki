@@ -28,7 +28,8 @@
 
 > **After the installation, open the .exe file.**
 **If you see Windows Defender warning, you can continue like that.**
-![winDef](https://user-images.githubusercontent.com/105669729/210625042-99d81a6f-7876-47d1-aff6-49867105b590.png)
+![İki](https://user-images.githubusercontent.com/105669729/210640045-ee455a6b-a184-4a2a-a483-e6a303d30be8.png)
+
 
 > **Now, you can run the setup wizard.**
 
