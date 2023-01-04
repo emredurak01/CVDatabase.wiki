@@ -92,13 +92,13 @@
 
 > **You can select the parameter (such as ID, Name, Surname, Date of Birth, Email, Phone and Tags) that you want to see. Subsequently you need to choose the filter condition. Some of them are “is, is not, greater than, greater or equal to, less than and less or equal to…”. Last, you need to write the filter that you want to search in the box and press the “✔” button.**
 
-![filter2](https://user-images.githubusercontent.com/105669729/210629948-eb7b70bf-09d7-4825-8741-19d9b5f50c0e.png)
+> ![filter2](https://user-images.githubusercontent.com/105669729/210629948-eb7b70bf-09d7-4825-8741-19d9b5f50c0e.png)
 
 > **If you want to remove the filters, you need to press the removeFilter button.**
-
 ![filter3](https://user-images.githubusercontent.com/105669729/210630075-cf2da3b5-88c0-4fb7-b233-75080b186d05.png)
 
 * **Buttons on the right-top**
+
 > **Yellow: Minimize, Purple: Always on top, Red: Close**
 
 ![sağ3](https://user-images.githubusercontent.com/105669729/210630331-68fa2f0a-a0bd-4590-87ff-1e2990b5e9be.png)
