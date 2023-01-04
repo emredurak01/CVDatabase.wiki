@@ -23,7 +23,7 @@
 **In that link you need to click “Releases” part.**
 ![install1](https://user-images.githubusercontent.com/105669729/210623926-bae39258-fad9-4a69-8e10-98d0be43edb2.png)
 
-> **Next, you need to click the current version to download installation wizard.**
+> **Next, you need to download the current version of the .exe file.**
 ![install2](https://user-images.githubusercontent.com/105669729/210623500-1ba943cd-6d28-484d-9746-0bbcaf499b43.png)
 
 > **After the installation, open the .exe file.**
