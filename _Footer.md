@@ -56,7 +56,7 @@
 > **To add additional information to the CV, such as education, experience, publications, interests, skills, or tags, after creating the CV, click on the corresponding header in the tree view on the right side of the application. Then click the "Add" button again to open a window where you can enter the information. Fill out the text fields with the appropriate information and click "Add" to save the information to the CV.**
 ![add5](https://user-images.githubusercontent.com/105669729/210627235-a064398c-1ec1-4d2f-8599-cd098d97d60c.png)
 
-> **To add more than one interest, skill, or tag at the same time, names can be separated with a comma (ex. tag1,tag2).**
+> **To add more than one interest, skill, or tag at the same time, names can be separated with a comma.**
 ![add6](https://user-images.githubusercontent.com/105669729/210627437-16f76382-896f-4e63-93ca-a090f5b87b71.png)
 
 * **How to edit**
