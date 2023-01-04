@@ -7,8 +7,6 @@
 ╚█████╔╝░░╚██╔╝░░██████╔╝██║░░██║░░░██║░░░██║░░██║██████╦╝██║░░██║██████╔╝███████╗
 ░╚════╝░░░░╚═╝░░░╚═════╝░╚═╝░░╚═╝░░░╚═╝░░░╚═╝░░╚═╝╚═════╝░╚═╝░░╚═╝╚═════╝░╚══════╝
 
-> ![icon](https://user-images.githubusercontent.com/105669729/210630899-e1593a65-2a88-4848-85f9-b18b9a3aeaaf.png)
-
 ***
 
 **CV Database is an open source CV application. It is a group project that we developed for the SE302 course. It is an easy-to-use program thanks to its compact and simple interface.**
